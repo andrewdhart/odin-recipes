@@ -1,0 +1,40 @@
+body {
+    background-color: rgb(238, 236, 206);
+}
+h1 {
+    background-color: blue;
+    text-align: center;
+    color: blackgrey;
+    font-size: 200px;
+}
+
+li {
+    list-style-position: h;
+    width: max-content;
+    font-size: 25px;
+    padding: 10px;
+    margin: 8px;
+}
+
+a:visited{
+    color: black;
+}
+
+a:hover{
+    color: white;
+}
+#one{
+    background-color: rgb(129, 207, 231);
+}
+
+#two{
+    background-color: rgb(147, 236, 147);
+}
+
+#three{
+    background-color: rgb(241, 175, 241);
+}
+
+#four{
+    background-color: pink;
+}
